@@ -163,7 +163,7 @@ This project was developed with ChatGPT’s help for:
 
 ## 🧑‍💻 Author
 
-**Your Name**
+**Yuvaraj**
 *University Collage of Engineering Arni, Tiruvannamalai*
 GitHub: [Yuvaraj-A07](https://github.com/Yuvaraj-A07)
 
